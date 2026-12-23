@@ -7,6 +7,7 @@
 📍 Ciudad de México, México
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40by0z__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/by0z__)
+[![Sitio web](https://img.shields.io/badge/Sitio_web-pcgyga.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pcgyga.com/)
 
 </div>
 
@@ -81,5 +82,6 @@ Sitio web para una repostería de pasteles personalizados, con galería de produ
 
 ## 📫 Contacto
 
+- 🌐 Sitio web: [pcgyga.com](https://pcgyga.com/)
 - 📸 Instagram: [@by0z__](https://instagram.com/by0z__)
 - 💻 GitHub: [@xBy0z](https://github.com/xBy0z)
