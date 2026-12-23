@@ -7,7 +7,7 @@
 📍 Ciudad de México, México
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40by0z__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/by0z__)
-[![Sitio web](https://img.shields.io/badge/Sitio_web-pcgyga.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pcgyga.com/)
+[![Sitio web](https://img.shields.io/badge/Sitio_web-pcgyga.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](http://pcgyga.com/)
 
 </div>
 
@@ -78,10 +78,14 @@ Landing page profesional y completamente responsiva para una empresa real de adm
 Sitio web para una repostería de pasteles personalizados, con galería de productos, **panel de administración** y backend en **Supabase**. Diseño editorial elegante con Tailwind CSS y tipografías Playfair Display + Inter, metadatos Open Graph para redes sociales.
 `HTML5` · `Tailwind CSS` · `JavaScript` · `Supabase` — 🔒 Repositorio privado
 
+### 🖥️ PC-GYGA — Sitio corporativo de servicios de TI
+Sitio web en producción con dominio propio para una empresa de **soluciones integrales en tecnologías de la información**: venta, mantenimiento, implementación y reparación de infraestructura tecnológica. Presenta servicios, portafolio y canales de contacto directo por WhatsApp y correo, con atención personalizada.
+🌐 En línea: [pcgyga.com](http://pcgyga.com/)
+
 > 🔒 La mayoría de mis repositorios son privados porque contienen trabajo para clientes y productos en desarrollo. Con gusto comparto acceso, código o una demo en vivo durante una entrevista.
 
 ## 📫 Contacto
 
-- 🌐 Sitio web: [pcgyga.com](https://pcgyga.com/)
+- 🌐 Sitio web: [pcgyga.com](http://pcgyga.com/)
 - 📸 Instagram: [@by0z__](https://instagram.com/by0z__)
 - 💻 GitHub: [@xBy0z](https://github.com/xBy0z)
