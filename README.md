@@ -86,6 +86,5 @@ Sitio web en producción con dominio propio para una empresa de **soluciones int
 
 ## 📫 Contacto
 
-- 🌐 Sitio web: [pcgyga.com](http://pcgyga.com/)
 - 📸 Instagram: [@by0z__](https://instagram.com/by0z__)
 - 💻 GitHub: [@xBy0z](https://github.com/xBy0z)
